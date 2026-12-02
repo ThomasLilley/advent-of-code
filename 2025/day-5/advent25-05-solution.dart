@@ -1,7 +1,4 @@
 import 'dart:io';
-import 'dart:math';
-
-import '../day-2/advent25-02-solution.dart';
 
 List<String> _input = [];
 
@@ -32,21 +29,18 @@ void solutionOne() {
   print("Solution One: ${freshIds.length}");
 }
 
-
-
 void solutionTwo() {
   final List<FreshRange> ranges = _input.first.split('\n').map(FreshRange.fromInput).toList();
   final Set<String> fresh = {};
   ranges..sort((a, b) => a.start.compareTo(b.start));
 
-
-  for(int i = 0; i < ranges.length; i++){
-    final a = ranges[i];
-    for(int j = 0; j < ranges.length; j++){
-      final b = ranges[j];
-      if(i == j) continue;
-    }
-  }
+  // for(int i = 0; i < ranges.length; i++){
+  //   final a = ranges[i];
+  //   for(int j = 0; j < ranges.length; j++){
+  //     final b = ranges[j];
+  //     if(i == j) continue;
+  //   }
+  // }
 
   print(ranges);
 
@@ -54,8 +48,8 @@ void solutionTwo() {
 }
 
 class FreshRange {
- int start;
- int end;
+  int start;
+  int end;
 
   FreshRange(this.start, this.end);
 

@@ -28,7 +28,6 @@ void main() {
 
   List<String> sortOrder = 'rvbgyo'.split('').toList();
   List<String> sortedProgram = [];
-  List<String> testProgram = 'groovyyoyo'.split('').toList();
 
   for (String letter in sortOrder) {
     for (String instruction in program) {
